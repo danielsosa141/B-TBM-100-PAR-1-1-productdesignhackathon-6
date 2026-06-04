@@ -1,0 +1,3 @@
+# Parcours utilisateur
+
+Notre site à été créer de manière à faciliter les personnes du quotidien à avoir accès à l'information sur l'environnement qui est autour de soit avec des informations fiables trié en amont par des sources d'information vérifiés. Cela permet de sensibiliser ces personnes qui sont curieuses et inquiètes sur l'impact environnementale de demain. On a basé notre site comme une bibliothèque c'est à dire on peut aller chercher des sujets sur l'environnement en particulier elles seront disponibles. La cause environnementale nous concerne tout de loin ou de près.
